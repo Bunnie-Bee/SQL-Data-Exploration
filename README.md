@@ -23,9 +23,9 @@ The primary goal of this analysis is to prepare, explore, and visualize customer
   This is to check the CustomerID for any reoccurring and get rid of them because it must be unique in case.
   Trimmed extra spaces and fixed data types
 <img width="619" height="274" alt="image" src="https://github.com/user-attachments/assets/924cd263-90a8-4e5c-8079-1df9da2aac95" />
- Converted to SeniorCitizen from 0/1 to NO/Yes:
-
-  Created a TenureGROUP Column
+ Converted to SeniorCitizen from 0/1 to NO/Yes
+<img width="390" height="520" alt="image" src="https://github.com/user-attachments/assets/1c1359d8-9137-48d6-97f8-ea8b31d9d27d" />
+ Created a TenureGROUP Column
   <img width="1280" height="630" alt="image" src="https://github.com/user-
   attachments/assets/876e4603-eb27-4b89-875e-1a38ca8a799f" />
   Contract Value Standardization
