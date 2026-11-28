@@ -38,4 +38,6 @@ from the pivot table and doughnut chart, we can see that 5,174 customers were re
 **Customer Churn by Contract Type**
 <img width="760" height="198" alt="image" src="https://github.com/user-attachments/assets/3a7a6b47-17d7-4ec5-a549-43f91848df41" />
 From the table and chart, monyhly contract customers account for the highest no.of churned customers, while biennial contract shows the strongest rentention.
-
+**Customer Churn by Tenure Group**
+<img width="669" height="176" alt="image" src="https://github.com/user-attachments/assets/b1dd225e-8205-43c8-b79a-f250cea8a271" />
+This analysis shows that customers with long tenure make up the largest group, while customers with intermediate tenure make up the smallest group.
