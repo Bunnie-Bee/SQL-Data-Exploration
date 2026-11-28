@@ -13,7 +13,7 @@ The primary goal of this analysis is to prepare, explore, and visualize customer
 * **Microsoft Excel (Data Analysis & Visualization):** Used to build Pivot Tables, calculate churn KPIs, and design an interactive dashboard highlighting retention trends across contracts, services, and customer segments.
 ## Dataset Source
 * **Dataset:** Telco Customer Churn Dataset (`Teleco_customers_churn_cleaned`)https://www.kaggle.com/datasets/blastchar/telco-customer-churn
-* **Files Included:** SQL cleaning/query scripts, cleaned dataset, and Excel visualization workbook *(update this line based on the files you upload to the repository)*.
+* **Files Included:** SQL cleaning/query scripts, cleaned dataset, and Excel visualization workbook *(https://1drv.ms/x/c/a16ee0d3f24b79dd/IQCTGxJ_LvJ2Qp-bLkCSOvGCAbju3DyeafhIyg76Ma_OwAM?e=gTmeFB)*.
 * **Exploratory Data Analysis (EDA)**
 * EDA techniques were applied in SQL and Excel to inspect data quality,identify patterns, and understanding relationship across variables.
 * **Checking for null/blank values**
