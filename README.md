@@ -41,3 +41,20 @@ From the table and chart, monyhly contract customers account for the highest no.
 **Customer Churn by Tenure Group**
 <img width="669" height="176" alt="image" src="https://github.com/user-attachments/assets/b1dd225e-8205-43c8-b79a-f250cea8a271" />
 This analysis shows that customers with long tenure make up the largest group, while customers with intermediate tenure make up the smallest group.
+Revenue Analysis by Customerchurn status
+Customers who stayed with the company contributed more to both toal charges and monthly charges than customers who left.However,customers who churned still accounted for a considerable amount of revnune.
+<img width="693" height="224" alt="image" src="https://github.com/user-attachments/assets/8f5a5065-0362-46ff-a8cb-579d4c1f85ed" />
+**RECOMMENDATIONS**
+  1. Incentivize Long-Term Contracts Over Month-to-Month Plans
+• The Finding: Month-to-month customers have the highest churn rate at 42.71%, compared to 11.27% for one-year contracts and 2.83% for two-year contracts.
+• Recommendation: Offer discounted rates, loyalty credits, or free service upgrades to encourage monthly subscribers to switch to annual or two-year plans.
+2. Improve Retention During the First 12 Months (Short Tenure)
+• The Finding: Customers in their first year (0–12 months) churn at the highest rate (~47.44%), whereas churn drops sharply once customers pass the 2-year mark (Long tenure: ~14.04%).
+• Recommendation: Launch a targeted onboarding and check-in program during months 1–12, offering proactive support calls or milestone discounts at the 6-month and 12-month marks.
+3. Investigate Fiber Optic Service Quality & Pricing
+The Finding: Fiber optic customers churn at 41.89%—more than double the rate of DSL customers (18.96%) and much higher than the 73.46% overall retention baseline, likely tied to higher monthly bills (churned users pay an average of $74.44/month vs. $61.27/month for retained users).
+• Recommendation: Audit fiber optic network reliability and pricing tiers, and introduce bundle discounts or speed-tier options to reduce price sensitivity.
+
+**THE DASHBOARD**
+<img width="960" height="274" alt="image" src="https://github.com/user-attachments/assets/eaaa2378-5e51-49fc-add1-3d67d299e4eb" />
+**THANK YOU.**
